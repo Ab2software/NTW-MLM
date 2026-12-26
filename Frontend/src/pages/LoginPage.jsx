@@ -73,29 +73,6 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <div className="mt-5 pt-5 border-t border-neutral-800 flex gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              setEmail('investor@wealthvault.in');
-              setPassword('Investor@123');
-            }}
-            className="flex-1 py-2 rounded-xl bg-yellow-400/10 text-yellow-300 text-xs font-semibold hover:bg-yellow-400/20"
-          >
-            Demo Investor
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              setEmail('admin@wealthvault.in');
-              setPassword('Admin@123');
-            }}
-            className="flex-1 py-2 rounded-xl bg-neutral-800 text-yellow-300 text-xs font-semibold hover:bg-blue-100"
-          >
-            Demo Admin
-          </button>
-        </div>
-
         <p className="mt-6 text-center text-xs text-neutral-400">
           Don&apos;t have an account?{' '}
           <Link to="/register" className="font-semibold text-yellow-600 hover:underline">
